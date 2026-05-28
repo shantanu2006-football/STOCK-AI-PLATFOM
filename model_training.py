@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+yfinance
+streamlit
+plotly
+ta
+joblib
+vaderSentiment
